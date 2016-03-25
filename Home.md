@@ -20,7 +20,8 @@ Qt is a powerful framework that powers millions of devices and applications whic
 ### What does Inqlude do
 
 Qt can't cover all use cases. Hence many third party libraries based on Qt have been built to make the work easy for the developers. There are millions of such libraries and so it is not easy to find a library that fulfills developer requirements. Of Course googling is not a good approach to find these libraries. 
-**So what if there would be one place where developers could find all Qt libraries and authors of libraries could publish them to rest of the Qt developers. Inqlude was introduced to address this challenge. **
+
+So what if there would be one place where developers could find all Qt libraries and authors of libraries could publish them to rest of the Qt developers. Inqlude was introduced to address this challenge.
 
 Inqlude contains information about Qt libraries available on the web. Moreover it provides tooling to access and integrate the data and download sources or binaries ready to use. Inqlude benefits both application and library developers. 
 * As an application developer, you have one place to find your libraries.
