@@ -63,7 +63,7 @@ Qt language bindings are not added to Inqlude. Following are some Qt language bi
 
 
 One last thing : 
-**If you are a Qt application developer, try Inqlude and make your work easy and productive.**
+**If you are a Qt application developer, try Inqlude and make your work easy and efficient.**
 
 
 
