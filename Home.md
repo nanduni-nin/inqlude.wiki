@@ -27,7 +27,7 @@ Inqlude contains information about Qt libraries available on the web. Moreover i
 * As an application developer, you have one place to find your libraries.
 * As a library developer, you have one central place where you can publish that.
 
-To get libraries from Inqlude, go through [https://inqlude.org/get.html](https://inqlude.org/get.html). More information available at [http://nandunigsoc.blogspot.com/2016/03/view-website-locally.html](http://nandunigsoc.blogspot.com/2016/03/view-website-locally.html).
+To get libraries from Inqlude, follow [https://inqlude.org/get.html](https://inqlude.org/get.html). More information available at [http://nandunigsoc.blogspot.com/2016/03/view-website-locally.html](http://nandunigsoc.blogspot.com/2016/03/view-website-locally.html).
 
 ---
 
