@@ -5,7 +5,7 @@
 This guide will walk you through following.
 
 * What is Qt
-* What does Inqlude do 
+* What is Inqlude 
 * How to contribute Inqlude
 * Some Qt language bindings
 
