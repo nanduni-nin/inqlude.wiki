@@ -17,7 +17,7 @@ Qt is a powerful framework that powers millions of devices and applications whic
 
 ---
 
-### What does Inqlude do
+### What is Inqlude
 
 Qt can't cover all use cases. Hence many third party libraries based on Qt have been built to make the work easy for the developers. There are millions of such libraries and so it is not easy to find a library that fulfills developer requirements. Of Course googling is not a good approach to find these libraries. 
 
