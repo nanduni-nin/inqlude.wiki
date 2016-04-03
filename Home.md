@@ -34,8 +34,8 @@ To get libraries from Inqlude, follow [https://inqlude.org/get.html](https://inq
 ### How to contribute Inqlude
 
 Any developer who wish to release a Qt based library can publish it in Inqlude by adding its metadata.
-Any developer who notices updates in the existing metadata can update them.
-Any developer who find some Qt library missing in Inqlude can add that to Inqlude.
+Also any developer who notices updates in the existing metadata can update them.
+Meanwhile any developer who find some Qt library missing in Inqlude can add that to Inqlude.
 
 More information available at [https://inqlude.org/contribute.html](https://inqlude.org/contribute.html).
 
