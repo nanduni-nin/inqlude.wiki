@@ -2,8 +2,6 @@ Watching how people do things is a great way to learn their goals, values and pr
 
 We observed few people trying out the current Inqlude website, noted down the breakdowns and interesting moments to identify the user needs properly. 
 
-# Observations
-
 ## User 1
 
 I observed User 1 trying out Inqlude for the first time.  
