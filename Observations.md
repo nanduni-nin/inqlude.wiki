@@ -28,7 +28,7 @@ So he typed the phrase ‘plot graph’ in search box and then found the link to
 
 # General comments
 
-As a next step, we contacted few Qt interest users at interest@qt-project.org. Shown below are some of their general comments.
+As a next step, we contacted few Qt interest users at interest@qt-project.org. Listed below are some of their general comments.
 
 ## User 1
 
