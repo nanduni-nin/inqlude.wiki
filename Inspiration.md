@@ -1,4 +1,4 @@
-We found some interesting tools which are related in some way to the topic of finding libraries or applications. Following are some of interesting features we examined.
+We found some interesting tools which are related in some way to the topic of finding libraries or applications. Following are some interesting features we examined.
 
 ## [Qt-Apps.org](http://qt-apps.org/) : Community portal for Qt applications software
 
@@ -28,7 +28,7 @@ We found some interesting tools which are related in some way to the topic of fi
 
 * Categories by name: a separate page to display all the categories and subcategories grouped according to the different letters of the alphabet taken in alphabetical order
 
-* Projects by name: a separate page to display the list of projects grouped according to the different letters of the alphabet taken in alphabetical order, selecting the required letter filters the projects starting with that letter 
+* Projects by name: a separate page to display the list of projects grouped according to the different letters of the alphabet taken in alphabetical order, selecting a letter filters the projects starting with that letter 
 
 * The entire website utilizes a consistent set of formatting (styles and graphics) which does not distract the user
 
@@ -78,7 +78,7 @@ We found some interesting tools which are related in some way to the topic of fi
 
 * Logo of the website and a search box placed at the center of the home page
 
-* Search by Modules, Distributions, Authors, All
+* Search by 'Modules', 'Distributions', 'Authors', 'All'
 
 ## [Webstatsdomain](http://webstatsdomain.org/top-sites/up/) : Analyzes data about domains and keywords 
 
@@ -88,4 +88,4 @@ We found some interesting tools which are related in some way to the topic of fi
 
 * Categorization as ‘All’, ‘Social’, ‘Search’ and ‘Advertisement’
 
-* List of the filtered results are shown along with their corresponding domain, title, country, rank etc.
+* List of the filtered results are shown along with the domain, title, country, rank etc.
