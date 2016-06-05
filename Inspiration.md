@@ -12,13 +12,13 @@ We found some interesting tools which are related in some way to the topic of fi
 
 ## [The Ruby Toolbox](https://www.ruby-toolbox.com/) :  A comprehensive catalog of Ruby and Rails plugins, gems and projects
 
-* This is a website that consists of most of the features that we have been looking into, in fact it provides lots of inspiration
+* This is a website that contains most of the features that we have been looking into, in fact it provides lots of inspiration
 
 * The website is very clean and has a very organized layout, utilize very few colors (basically white, gray and black) and nice formatting
 
 * The titles of the main pages and the search box at the top ribbon of the website are well noticeable
 
-* Home page consists of separate sections for announcements, recent comments, latest resources, most popular projects, recently added projects and recently added categories. All projects and resources listed under these separate sections are linked to their details pages. 
+* Home page contains separate sections for announcements, recent comments, latest resources, most popular projects, recently added projects and recently added categories. All projects and resources listed under these separate sections are linked to their details pages. 
 
 * Mouse hover on a project name creates a popup box providing a brief description of the project 
 
@@ -34,7 +34,7 @@ We found some interesting tools which are related in some way to the topic of fi
 
 * The details page of an item provides a brief summary and links to website, reference doc, wiki, source code, bug tracker and mailing list. Mouse hover on a particular link pops up the address of the link
 
-* The details page also consists of some other important information like number of releases, current version and date of the current release, date of the first release etc. 
+* The details page also contains some other important information like number of releases, current version and date of the current release, date of the first release etc. 
 
 * Few small icons on top of the details page; icon of a heart provides an option to like that particular item and an icon of a comment displays the number of comments for that item. 
 
@@ -49,6 +49,16 @@ We found some interesting tools which are related in some way to the topic of fi
 * List of applications along with name, logo and the number of projects that it has been used with
 
 * Categorization of the available libraries using languages, licenses and keywords
+
+## [cdnjs](https://cdnjs.com/) : Host all the popular libraries - JavaScript, CSS, SWF, images 
+
+* Has separate pages for About, Browse libraries, Support us, Source, Git stats, Network, Chat and Request a library linked from the home page
+
+* A large search box with an inner text of 'Search from 2195 libraries...' is placed at the center of the home page 
+
+* Browse libraries page contains a table of libraries with two columns for library name and link. Every two consecutive rows has two different colors (white and gray) to display the details of each single row clearly
+
+* The details page of a library contains important information like summary, version, links to the source code and tutorials and related tags
 
 ## [Qtsoftware](http://www.qtsoftware.de/oxShop/) : Web shop will ease your ordering of Qt software
 
@@ -74,7 +84,7 @@ We found some interesting tools which are related in some way to the topic of fi
 
 ## [CPAN ](http://search.cpan.org/) : Comprehensive Perl archive network
 
-* Have separate pages for Home, Authors, Recent, News, Mirrors, FAQ and Feedback linked from the top ribbon of the home page
+* Has separate pages for Home, Authors, Recent, News, Mirrors, FAQ and Feedback linked from the top ribbon of the home page
 
 * Logo of the website and a search box placed at the center of the home page
 
