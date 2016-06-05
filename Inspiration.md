@@ -10,7 +10,7 @@ We found some interesting websites which were related in some or the other way t
 
 * The details page is quite different from Inqlude as it includes screenshots and some extra details like minimum required Qt version
 
-## [The Ruby Toolbox](https://www.ruby-toolbox.com/) :  A comprehensive catalog of Ruby and Rails plug-ins, gems
+## [The Ruby Toolbox](https://www.ruby-toolbox.com/) :  A comprehensive catalog of Ruby and Rails plug-ins, gems and projects
 
 * This is a website that consists of most of the features that we have been looking into, in fact it provides lots of inspiration
 
