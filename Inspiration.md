@@ -2,9 +2,9 @@ We found some interesting tools which are related in some way to the topic of fi
 
 ## [Qt-Apps.org](http://qt-apps.org/) : Community portal for Qt applications software
 
-* Provides an easy and interesting way to find qt applications
+* Provides an easy and interesting way to find Qt applications
 
-* Comprises two types of categorization of the available qt applications; one based on ‘Latest’, ‘Alphabetical’, ‘Highest rated’,‘Most downloaded’ and another based on the type of application 
+* Comprises two types of categorization of the available Qt applications; one based on ‘Latest’, ‘Alphabetical’, ‘Highest rated’,‘Most downloaded’ and another based on the type of application 
 
 * List of applications along with a screenshot, name, type, version, number of comments, number of fans and a score representing the rating
 
