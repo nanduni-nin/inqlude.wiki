@@ -1,4 +1,4 @@
-We found some interesting websites which were related in some or the other way to the topic of finding libraries or applications. Following are some of the interesting features we examined in them.
+We found some interesting websites which are related in some way to the topic of finding libraries or applications. Following are some of the interesting features we examined in them.
 
 ## [Qt-apps.org](http://qt-apps.org/) : Community Portal for Qt Applications Software
 
