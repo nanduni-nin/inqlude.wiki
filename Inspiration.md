@@ -10,16 +10,6 @@ We found some interesting websites which were related in some or the other way t
 
 * The details page is quite different from Inqlude as it includes screenshots and some extra details like minimum required Qt version
 
-## [Qtsoftware](http://www.qtsoftware.de/oxShop/) : Web shop will ease your ordering of Qt software
-
-* Provides an easy and interesting way to find Qt software, but more specifically designed for ordering purposes 
-
-* Implements a product search where user can either type the name, keyword or narrow down the product search by filtering using the product category and manufacturer
-
-* Consists of categories and subcategories of Qt software
-
-* Has an option to sort the list of software using title and price
-
 ## [The Ruby Toolbox](https://www.ruby-toolbox.com/) :  A comprehensive catalog of Ruby and Rails plug-ins, gems
 
 * This is a website that consists of most of the features that we have been looking into, in fact it provides lots of inspiration
@@ -47,6 +37,16 @@ We found some interesting websites which were related in some or the other way t
 * The details page also consists of some other important information like number of releases, current version and date of the current release, date of the first release etc. 
 
 * Few small icons on top of the details page; icon of heart provides an option to like the item (project/resource), icon of comment displays the number of comments for that particular item. 
+
+## [Qtsoftware](http://www.qtsoftware.de/oxShop/) : Web shop will ease your ordering of Qt software
+
+* Provides an easy and interesting way to find Qt software, but more specifically designed for ordering purposes 
+
+* Implements a product search where user can either type the name, keyword or narrow down the product search by filtering using the product category and manufacturer
+
+* Consists of categories and subcategories of Qt software
+
+* Has an option to sort the list of software using title and price
 	
 ## [manjaro.org](https://forum.manjaro.org/) : List of Qt Applications
 
