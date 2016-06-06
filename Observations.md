@@ -46,4 +46,5 @@ As a next step, we contacted few Qt interest users at interest@qt-project.org. L
 * Very nice and simple layout
 * Good readability of the text 
 * The categorization should be more plastic, like to see a tag system
+* Good to have a categorization by C++ only/QML Only/ C++&QML and a breakdown by category (Network, Reports, etc.)
 * Could add some missing information (Qt versions compatible with the library, explicit set of platforms on which the library is supposed to work, meta-packages groups, dependencies etc.)
